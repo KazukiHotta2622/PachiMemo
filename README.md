@@ -32,7 +32,7 @@
 
 ### 1. Supabaseの準備
 1. [Supabase](https://supabase.com/) で新しいプロジェクトを作る（Freeプラン）
-2. SQL Editor で `supabase/migrations/20261209000000_init.sql` の中身を実行する
+2. SQL Editor で `supabase/migrations/` のSQLを、ファイル名の順にすべて実行する（テーブル作成 → 権限の付与）
 3. Authentication → Sign In / Providers で Email が有効になっていることを確認する
 4. Project Settings → API で、Project URL と公開用のキー（anon / publishable key）を控える
 
